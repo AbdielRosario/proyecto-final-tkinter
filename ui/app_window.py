@@ -23,3 +23,8 @@ class AppWindow(tk.Tk):
         )
         self.notebook.add(self.producto_frame, text="Productos")
         self.notebook.add(self.categoria_frame, text="Categorías")
+        self.notebook.bind("<<NotebookTabChanged>>", self._al_cambiar_pestana)
+
+    def _al_cambiar_pestana(self, _evento):
+        if self.notebook.select() == str(self.producto_frame):
+            self.producto_frame.refrescar()

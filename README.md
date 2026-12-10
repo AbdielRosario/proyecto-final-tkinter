@@ -33,10 +33,13 @@ python -m unittest discover -s tests -v
 - `service/`: validaciones, reglas de negocio y errores de dominio.
 - `ui/`: interfaz Tkinter, frames y ventana principal con `ttk.Notebook`.
 - `main.py`: construcción de repositorios y servicios e inyección en la UI.
-- `tests/`: pruebas de servicios y del flujo integrado.
+- `tests/`: pruebas de servicios, flujo integrado y recorrido de la interfaz
+  (esta última requiere un entorno gráfico disponible).
 
 La interfaz recibe los servicios por constructor. Las capas de modelo,
-repositorio y negocio no dependen de Tkinter.
+repositorio y negocio no dependen de Tkinter. Al volver a la pestaña Productos,
+la lista de categorías se actualiza para reflejar los cambios hechos en la otra
+pestaña.
 
 ## Equipo
 
