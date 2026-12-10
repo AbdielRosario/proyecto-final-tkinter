@@ -1,3 +1,4 @@
+# Autor: Leybon Yariel Polanco Santana
 class ProductoRepository:
     def __init__(self):
         self.productos = {}

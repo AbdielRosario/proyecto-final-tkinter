@@ -1,3 +1,4 @@
+# Autor: Leybon Yariel Polanco Santana
 class CategoriaRepository:
     def __init__(self):
         self.categorias = {}
